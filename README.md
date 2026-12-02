@@ -10,9 +10,19 @@ The literature review and project proposal are still being revised. The experime
 
 [Research question](00-research/README.md) | [Concept map](00-research/concept-map.txt) | [Related work notes](00-research/related-work.md)
 
+## December 2026 update — identity and Windows endpoint testbed
+
+A separate two-host KVM identity testbed has been implemented alongside the earlier Linux SIEM experiments. It includes a Windows Server 2025 Active Directory domain (`research.test`) with **65 synthetic, disabled accounts** in six departments, segmented libvirt networks, and a shut-down/disconnected Windows 11 template VM.
+
+During the **1 December 2026** infrastructure validation, both hosts retained their firewall tables across reboot. A libvirt network initialization race changed firewall-rule priority and temporarily prevented cross-host domain-controller connectivity; a position-correcting routing helper restored host-to-DC DNS, LDAP discovery and TCP reachability. A libvirt network lifecycle hook has been manually tested, but **automatic invocation after restart and running-guest isolation remain unverified**.
+
+This is infrastructure engineering toward the research protocol, **not** evidence that Windows provenance telemetry, an incident-reconstruction benchmark or a provenance detector is operating.
+
+[December identity-lab record](02-docs/04-dec-2026-identity-lab.md) · [Development log](development-log/2026-12-01-infrastructure.md) · [Sanitized configuration patterns](infrastructure/README.md) · [Changelog](CHANGELOG.md)
+
 ## Laboratory setup
 
-I use two Ubuntu machines and a Wazuh virtual machine. One Ubuntu host runs KVM/libvirt and hosts the Wazuh manager, indexer and dashboard (version 4.14.9). The second host is used for controlled Linux experiments with a Wazuh agent, Falco and Linux Audit.
+The previously documented October SIEM baseline uses two Ubuntu hosts and a Wazuh virtual machine (version 4.14.9), with controlled Linux telemetry experiments. The December identity-and-endpoint extension is documented separately; the two dated configurations should not be treated as one simultaneously validated deployment.
 
 [Current lab architecture](02-docs/02-home-lab-architecture-map.md) · [Network setup](02-docs/01-network-architecture.md)
 
