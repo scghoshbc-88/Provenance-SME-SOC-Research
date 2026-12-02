@@ -10,6 +10,8 @@ The literature review and project proposal are still being revised. The experime
 
 [Research question](00-research/README.md) | [Concept map](00-research/concept-map.txt) | [Related work notes](00-research/related-work.md)
 
+**Technical manuals:** [Reproduction Guide v1.1](documentation/PIDS_Technical_Reproduction_Guide_v1.1.md) · [Recovery Runbook v1.1](documentation/Infrastructure_Recovery_Runbook_v1.1.md) · [Backup policy](documentation/backup-and-recovery-policy.md) · [Version history](documentation/version-history.md). The original DOCX/PDF guides are kept private because they include real lab identifiers.
+
 ## December 2026 update — identity and Windows endpoint testbed
 
 A separate two-host KVM identity testbed has been implemented alongside the earlier Linux SIEM experiments. It includes a Windows Server 2025 Active Directory domain (`research.test`) with **65 synthetic, disabled accounts** in six departments, segmented libvirt networks, and a shut-down/disconnected Windows 11 template VM.
