@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01 — Technical manual v1.1 (publication update)
+
+- Published sanitized, cross-referenced Markdown v1.1 reconstruction and recovery manuals based on private historical DOCX/PDF guides.
+- Added confidential backup and recovery policy plus manual version history.
+- Retained earlier experimental evidence and noted validation limits explicitly.
+- Original documents and actual off-host backup operations remain private and are **not** represented as uploaded or completed.
+
 This changelog tracks published documentation changes, rather than treating a Git commit date as an experimental execution date.
 
 ## 2026-12-01 — Identity laboratory infrastructure extension
