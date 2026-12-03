@@ -1,11 +1,13 @@
 # BCIT graduate research proposal — project overview
 
 **Academic title:** Application of Provenance-Based Intrusion Detection Systems (PIDS) in Small and Medium Enterprise (SME) Environments Using Real-Time Security Telemetry: A Controlled Quasi-Experimental Comparison  
-**Researcher:** Shyamal Ghosh · **Institution:** British Columbia Institute of Technology (BCIT), BTech Cybersecurity and Digital Forensics  
+**Researcher:** Shyamal Ghosh · ****Supervisor: Dr. Joe Ilsever**
+**Institution:** British Columbia Institute of Technology (BCIT), BTech Cybersecurity and Digital Forensics  
 **Course proposal:** Graduation Project, 1 December 2026  
-**Status:** Final **proposal**, not a report of completed experimental findings. Proposed scored work: January–March 2027 (subject to course calendar and readiness).
+**Status:** **Final** **proposal**,  
+Proposed scored work: January–March 2027 (subject to course calendar and readiness).
 
-This is a **public research-facing summary** of the final 61-page BCIT course proposal, not a verbatim reproduction. The original academic document includes student identification and assignment information and is held privately; this repository does not imply institutional endorsement or completed research.
+This is a **public research-facing summary** of the final BCIT graduate research proposal, not a verbatim reproduction. The original academic document is held privately. 
 
 ## Research problem and aim
 
