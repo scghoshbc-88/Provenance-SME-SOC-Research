@@ -1,4 +1,4 @@
-# BCIT PIDS research proposal — public project overview
+# BCIT graduate research proposal — project overview
 
 **Academic title:** Application of Provenance-Based Intrusion Detection Systems (PIDS) in Small and Medium Enterprise (SME) Environments Using Real-Time Security Telemetry: A Controlled Quasi-Experimental Comparison  
 **Researcher:** Shyamal Ghosh · **Institution:** British Columbia Institute of Technology (BCIT), BTech Cybersecurity and Digital Forensics  
