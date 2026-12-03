@@ -4,11 +4,11 @@ This is the laboratory notebook for my ongoing BTech Cybersecurity and Digital F
 
 I am investigating a practical question: **can relationships between processes, files and security events help an analyst reconstruct an incident more reliably than a conventional SIEM timeline?** I am particularly interested in what remains possible when an organization has limited monitoring resources or some telemetry is missing.
 
-The literature review and project proposal are still being revised. The experiments below are feasibility work, not a completed provenance-based intrusion detection system.
+The BCIT Graduation Project 1 proposal was finalized on 1 December 2026; the experimental comparisons remain planned. The experiments below are feasibility work, not a completed provenance-based intrusion detection system.
 
 **Research summary.** I am testing whether process and file relationships recovered from ordinary SOC telemetry can help reconstruct incidents in a small-organization setting. Controlled Linux Audit experiments have so far supported a limited process-creation and file-open chain, not an automated detector. The proposed next study compares alert-only investigation, runtime-event correlation, and provenance-assisted reconstruction using common ground truth and deliberately incomplete telemetry. The central unresolved question is whether any improvement comes from causal analysis rather than collecting additional events.
 
-[Research question](00-research/README.md) | [Concept map](00-research/concept-map.txt) | [Related work notes](00-research/related-work.md)
+**[Read the final BCIT proposal overview (1 December 2026)](00-research/BCIT-final-proposal-2026-overview.md)** | [Research questions and methodology](00-research/README.md) | [Concept map](00-research/concept-map.txt) | [Related work notes](00-research/related-work.md)
 
 **Technical manuals:** [Reproduction Guide v1.1](documentation/PIDS_Technical_Reproduction_Guide_v1.1.md) · [Recovery Runbook v1.1](documentation/Infrastructure_Recovery_Runbook_v1.1.md) · [Backup policy](documentation/backup-and-recovery-policy.md) · [Version history](documentation/version-history.md). The original DOCX/PDF guides are kept private because they include real lab identifiers.
 

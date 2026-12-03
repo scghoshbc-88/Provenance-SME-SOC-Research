@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-02 — Public summary of final BCIT research proposal
+
+- Published a research-facing overview of the finalized 1 December FSCT 8611 proposal, including RQ1–RQ5, A/B/C matched-input comparisons, four surrogate scenarios, five trials per scenario, 0/10/25% induced loss, and the prespecified primary outcome.
+- Corrected prior navigation and older research notes that still described the proposal as an unfinished draft.
+- Did not publish the 61-page original course assignment because its cover includes a student identifier. Full assignment remains private.
+
+
 ## 2026-12-01 — Technical manual v1.1 (publication update)
 
 - Published sanitized, cross-referenced Markdown v1.1 reconstruction and recovery manuals based on private historical DOCX/PDF guides.
